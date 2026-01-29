@@ -1,0 +1,5 @@
+{
+  "name": "CricPredict AI - IPL Match Analyst",
+  "description": "An advanced AI-powered cricket analysis dashboard that provides deep insights, score predictions, and winning probabilities for IPL matches using Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
